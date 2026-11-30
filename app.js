@@ -3,6 +3,9 @@
   const form=document.querySelector('form');
   const status=document.querySelector('#status');
   const inputs=form.elements;
+  // ?hide=barge,island starts with those Show toggles off (for embedded demos).
+  for(const id of (new URLSearchParams(location.search).get('hide')||'').split(','))
+    if(['foam','buoy','barge','island'].includes(id))inputs[id].checked=false;
   let engine, changed=true, active=true;
   function values(){
     return {speed:inputs.wind.valueAsNumber, heading:inputs.heading.valueAsNumber,

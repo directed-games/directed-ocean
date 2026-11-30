@@ -27,6 +27,10 @@ Then open **http://127.0.0.1:8000/** in a WebGPU- or WebGL2-capable browser (Chr
 - **Default:** Uses WebGPU when available, falling back automatically to WebGL2.
 - **Force WebGL2:** Append `?backend=webgl2` to the URL (e.g. `http://127.0.0.1:8000/?backend=webgl2`).
 
+### Starting with objects hidden
+
+- **Hide Show toggles at start:** Append `?hide=` with a comma-separated list of `foam`, `buoy`, `barge` and `island` (e.g. `http://127.0.0.1:8000/?hide=barge,island`). The checkboxes start unticked and still work.
+
 ### Controls
 
 | Input | Action |
