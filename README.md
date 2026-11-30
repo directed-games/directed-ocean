@@ -2,6 +2,8 @@
 
 A zero-dependency, real-time 3-cascade FFT ocean simulation with GPU buoyancy, ballistic barge-slam spray, procedural foam, and coastal shoal shading. Runs natively on **WebGPU** with an automatic **WebGL2** fallback—no build step, bundler, external libraries, or downloaded assets.
 
+**Live Demo:** [directedgames.com/packages/directed-ocean/](https://directedgames.com/packages/directed-ocean/)
+
 ![Directed Ocean overview at 100 m camera distance, 15 m/s 235° SW wind, 100 m peak wavelength](screenshots/ocean-buoy-overview.png)
 
 | Wide 100 m view: 15 m/s, 235° SW, 100 m swell | Close-up: buoy pitching in the 100 m swell |
@@ -139,6 +141,12 @@ Uncapped 1280×800 GPU benchmarks in Chrome on macOS (`12 m/s`, `45° NE`, `38 m
 | Directed Ocean | WebGPU | 0.37 ms | 0.19 ms solver + 4× MSAA render |
 | Directed Ocean | WebGL2 | 1.13 ms | 3-cascade Stockham IFFT + GPU buoy |
 | Extracted reference (`/preview/`) | WebGPU | 1.41 ms | Three.js r185 + 3-cascade compute FFT |
+
+---
+
+## Looking for Collaborators
+
+Interested in real-time ocean simulation, WebGPU/WGSL shaders, hydrodynamics, or building with Directed Games? Reach out on X at **[@jgrebski](https://x.com/jgrebski)**—PRs, ideas, and collaborators are welcome.
 
 ---
 
