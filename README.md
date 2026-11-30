@@ -2,6 +2,12 @@
 
 A zero-dependency, real-time 3-cascade FFT ocean simulation with GPU buoyancy, ballistic barge-slam spray, procedural foam, and coastal shoal shading. Runs natively on **WebGPU** with an automatic **WebGL2** fallback—no build step, bundler, external libraries, or downloaded assets.
 
+![Directed Ocean overview with buoy and sea-state controls](screenshots/ocean-buoy-overview.png)
+
+| Close-up: buoy pitching in choppy waves | Wider view: 19.5 m/s directional swell |
+| :---: | :---: |
+| ![Close-up of moored buoy in rolling waves and foam](screenshots/ocean-buoy-closeup.png) | ![Wide ocean view under 19.5 m/s directional swell with buoy](screenshots/ocean-buoy-swell.png) |
+
 ---
 
 ## Quick Start (How to Use)
